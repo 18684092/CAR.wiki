@@ -58,24 +58,33 @@ if (int(string[1]) == 1):
 ```
 ...which relies upon the `AT+CGNSINF` command returning something sensible and that it also returns the expected number of parameters and in addition to this it also expects Python to be able to cast the string into an integer. This code failed intermittently. 
 
-It has been replaced by returning a dictionary of parsed values `gpsD = gpsToDict(raw)`
+It has been replaced by returning a dictionary of parsed values `gpsD = gpsToDict(raw)` and testing for errors, quality and whether the SIM7000G thinks there is a fix within a loop.
 
-```diff
+This method tests for the GNSS_RUN_STATUS, FIX_STATUS, UTC_DATE_TIME for correctness, as well as DOP quality. It is also possible to check for C/N0 (carrier-to-noise density). UTC_DATE_TIME correctness is checked when the raw data is parsed within the `gpsFormat.py` module and could easily be updated to double check yyyy/mm/dd/hh with current time.
+
+```
 # Get positioning data
-raw = - gsm.atcmd('AT+CGNSINF', printable=True)
-gpsD = gpsToDict(raw)
-fix = + gpsD['FIX_STATUS']
-gnss = gpsD['GNSS_RUN_STATUS']
-meandop = gpsD['MEAN_DOP_RATING']
-fixed = gnss == "1" and fix == "1"
-quality = meandop in ACCEPTED_DOPS
-error = gpsD['ERROR']
-if fixed and quality and not error:
-    lat = gpsD['LATITUDE']
-    lon = gpsD['LONGITUDE']
-    yy = gpsD['YEAR']
-    mm = gpsD['MONTH']
-    ...
+fixed = False
+while not fixed:
+    time.sleep(1)
+    raw = gsm.atcmd('AT+CGNSINF', printable=True)
+    gpsD = gpsToDict(raw)
+
+    fix = gpsD['FIX_STATUS']
+    gnss = gpsD['GNSS_RUN_STATUS']
+    meanDOP = gpsD['MEAN_DOP_RATING']
+
+    quality = meanDOP in ACCEPTED_DOPS
+    satFix = gnss == "1" and fix == "1"
+    error = gpsD['ERROR']
+    fixed = quality and satFix and not error
+
+# We have a good fix on position
+lat = gpsD['LATITUDE']
+lon = gpsD['LONGITUDE']
+yy = gpsD['YEAR']
+mm = gpsD['MONTH']
+...
 ```
 
 ## Known Problems
