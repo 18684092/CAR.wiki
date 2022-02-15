@@ -34,3 +34,5 @@
 - [GPS Selective Availability](https://gisgeography.com/selective-availability-gps/)
 - [Error Analysis](https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System)
 - [Dilution Of Precision](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
+
+### Getting a GPS Fix (Warm Up)
