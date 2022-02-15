@@ -75,7 +75,7 @@ if fixed and quality not error:
     yy = fix = gpsD['YEAR']
     mm = fix = gpsD['MONTH']
     ...
-'''
+```
 
 ## Known Problems
 - Flashing of the LEDs is not correct - toggling happens with intermittent on/off lengths - think this is caused by blocking functions (like `time.sleep`)
