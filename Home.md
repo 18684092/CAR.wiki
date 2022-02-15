@@ -60,6 +60,23 @@ if (int(string[1]) == 1):
 
 It has been replaced by returning a dictionary of parsed values `gpsD = gpsToDict(raw)`
 
+```
+raw = gsm.atcmd('AT+CGNSINF', printable=True)
+gpsD = gpsToDict(raw)
+fix = gpsD['FIX_STATUS']
+gnss = gpsD['GNSS_RUN_STATUS']
+meandop = gpsD['MEAN_DOP_RATING']
+fixed = gnss == "1" and fix == "1"
+quality = meandop in ACCEPTED_DOPS
+error = gpsD['ERROR']
+if fixed and quality not error:
+    lat = gpsD['LATITUDE']
+    lon = gpsD['LONGITUDE']
+    yy = fix = gpsD['YEAR']
+    mm = fix = gpsD['MONTH']
+    ...
+'''
+
 ## Known Problems
 - Flashing of the LEDs is not correct - toggling happens with intermittent on/off lengths - think this is caused by blocking functions (like `time.sleep`)
 - Only *call_robot* state is sent - no GPS data - code is commented out
