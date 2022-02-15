@@ -2,7 +2,11 @@
 
 # Hardware
 
-## LILYGO® TTGO T-SIM7000G Module ESP32-WROVER-B Chip WiFi Bluetooth
+## LILYGO® TTGO T-SIM7000G Module ESP32-WROVER-B Chip
+ - WiFi 
+ - Bluetooth
+ - LTE
+ - GPS
  - 18560 Battery Holder 
  - Solar Charge Development Board
 
@@ -15,4 +19,5 @@
 <br>
 
 ## MicroPython Flow
+ - High-level program flow (Initialisation and Setup)
 <img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR1.drawio.png" alt="Flow Diagram">
