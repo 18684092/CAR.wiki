@@ -60,11 +60,11 @@ if (int(string[1]) == 1):
 
 It has been replaced by returning a dictionary of parsed values `gpsD = gpsToDict(raw)`
 
-```
+```diff
 # Get positioning data
-raw = gsm.atcmd('AT+CGNSINF', printable=True)
+raw = - gsm.atcmd('AT+CGNSINF', printable=True)
 gpsD = gpsToDict(raw)
-fix = gpsD['FIX_STATUS']
+fix = + gpsD['FIX_STATUS']
 gnss = gpsD['GNSS_RUN_STATUS']
 meandop = gpsD['MEAN_DOP_RATING']
 fixed = gnss == "1" and fix == "1"
