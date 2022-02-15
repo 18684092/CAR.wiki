@@ -27,3 +27,8 @@
 
 ### High-level program flow (Timer Loop)
 <img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR3.drawio.png" alt="Flow Diagram">
+
+## GPS Related
+- [HDOP, VDOP and PDOP](https://gisgeography.com/gps-accuracy-hdop-pdop-gdop-multipath/)
+- [How GPS Receivers Work](https://gisgeography.com/trilateration-triangulation-gps/)
+- [GPS Selective Availability](https://gisgeography.com/selective-availability-gps/)
