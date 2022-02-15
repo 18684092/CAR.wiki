@@ -19,9 +19,8 @@
 <br>
 
 ## Software - MicroPython Flow
- - High-level program flow (Initialisation and Setup)
+### High-level program flow (Initialisation and Setup)
 <img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR1.drawio.png" alt="Flow Diagram">
 
-
- - High-level program flow (Main Loop)
+### High-level program flow (Main Loop)
 <img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR2.drawio.png" alt="Flow Diagram">
