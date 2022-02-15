@@ -42,7 +42,6 @@ Only a few test scripts are currently within repo - actual CAR code is held back
 
 | DOP Value | Rating | Description |
 | --- | --- | --- |
-
 | <1 | Ideal | Highest possible confidence level to be used for applications demanding the highest possible precision at all times. |
 
 
