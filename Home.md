@@ -49,10 +49,10 @@ Only a few test scripts are currently within repo - actual CAR code is held back
 | 10-20 | Fair | Represents a low confidence level. Positional measurements should be discarded or used only to indicate a very rough estimate of the current location. |
 | >20 | Poor | At this level, measurements are inaccurate by as much as 300 meters with a 6-meter accurate device (50 DOP × 6 meters) and should be discarded. |
 * [Taken from Wikipedia](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
-
-
+<hr>
 
 ### Getting a GPS Fix had intermittent problems 
+
 The initial code used *example* code to test for a GPS fix such as:
 ```
 # Get positioning data
@@ -99,10 +99,12 @@ yy = gpsD['YEAR']
 mm = gpsD['MONTH']
 ...
 ```
+<hr>
 
 ## Known Problems
 - Flashing of the LEDs is not correct - toggling happens with intermittent on/off lengths - think this is caused by blocking functions (like `time.sleep`). Sleep can be replaced by a custom pause function that compares *time start* with *time start + delay*. **[edit: that is not the way to go. It is better though. More thought required.]**
 - Only *call_robot* state is sent - no GPS data - code is commented out
+<hr>
 
 ## Example Run
 
