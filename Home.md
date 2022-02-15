@@ -42,7 +42,7 @@ Only a few test scripts are currently within repo - actual CAR code is held back
 - SIM7000G has a [CEP](https://en.wikipedia.org/wiki/Circular_error_probable) of 2.5m
 - A DOP of 3 would mean 50% of positions would be 2.5 * 3 within 7.5m accuracy
 - Aiming for fixes within 5m would require a DOP of <2 (*ideal* or *excellent*)  
-- [A Paper](https://github.com/18684092/CAR/blob/main/Manuals/sensors-22-01289-v2.pdf) compared mobile phone GPS units under / near tree cover related to CEP and talks about differential systems and correction - *interesting*
+- [A Paper](https://github.com/18684092/CAR/blob/main/Manuals/sensors-22-01289-v2.pdf) compared mobile phone GPS units under / near tree cover related to CEP and discusses differential systems and correction - *interesting*
 
 | DOP Value | Rating | Description |
 | :-------: | :----- | :---------- |
