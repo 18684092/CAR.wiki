@@ -42,7 +42,7 @@
 ### Getting a GPS Fix had intermittent problems 
 The initial code used *example* code to test for a GPS fix such as:
 ```
-# Get positioning data
+## Get positioning data
 raw = gsm.atcmd('AT+CGNSINF', printable=True)
 string = raw.split(',')
 if (int(string[1]) == 1):
@@ -59,3 +59,7 @@ if (int(string[1]) == 1):
 ...which relies upon the `AT+CGNSINF` command returning something sensible and that it also returns the expected number of parameters and in addition to this it also expects Python to be able to cast the string into an integer. This code failed intermittently. 
 
 It has been replaced by returning a dictionary of parsed values `gpsD = gpsToDict(raw)`
+
+## Known Problems
+- Flashing of the LEDs is not correct - toggling happens with intermittent on/off lengths - think this is caused by blocking functions (like `time.sleep`)
+- Only *call_robot* state is sent - no GPS data - code is commented out
