@@ -35,7 +35,7 @@
 - [Error Analysis](https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System)
 - [Dilution Of Precision](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
 
-### Getting a GPS Fix (Warm Up)
+### Getting a GPS Fix had intermittent problems 
 The initial code used *example* code to test for a GPS fix such as:
 ```
 # Get positioning data
@@ -52,3 +52,6 @@ if (int(string[1]) == 1):
     lat=string[3]
     lon=string[4]   
 ```
+...which relies upon the `AT+CGNSINF` command returning something sensible and that it also returns the expected number of parameters and in addition to this it also expects Python to be able to cast the string into an integer. This code failed intermittently. 
+
+It has been replaced by returning a dictionary of parsed values `gpsD = gpsToDict(raw)`
