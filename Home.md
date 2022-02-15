@@ -73,8 +73,8 @@ error = gpsD['ERROR']
 if fixed and quality not error:
     lat = gpsD['LATITUDE']
     lon = gpsD['LONGITUDE']
-    yy = fix = gpsD['YEAR']
-    mm = fix = gpsD['MONTH']
+    yy = gpsD['YEAR']
+    mm = gpsD['MONTH']
     ...
 ```
 
