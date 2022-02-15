@@ -106,7 +106,7 @@ mm = gpsD['MONTH']
 
 ## Example Run
 
-As can be seen, with a poor signal, initialising the modem to registered with a mobile operator can take several tries. Sometimes up to 20.
+As can be seen, with a poor signal, initialising the modem to registered with a mobile operator can take several tries. Here it was *4* but Sometimes up to 20.
 ```
 IN MAIN
 INIT HARDWARE
@@ -114,14 +114,10 @@ INIT STATE MACHINE
 INIT MODEM
 Waiting for AT command response...
 RETRY 0
-COPS= 
-.RETRY 1
-COPS= 
-.RETRY 2
-COPS= 
-.RETRY 3
-COPS= 
-.RETRY 4
+RETRY 1
+RETRY 2
+RETRY 3
+RETRY 4
 ```
 
 Once registered a list of available operators can be retrieved
