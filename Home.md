@@ -61,7 +61,7 @@ if (int(string[1]) == 1):
 
 It has been replaced by returning a dictionary of parsed values `gpsD = gpsToDict(raw)` and testing for errors, quality and whether the SIM7000G thinks there is a fix within a loop.
 
-This method tests for the GNSS_RUN_STATUS, FIX_STATUS, UTC_DATE_TIME for correctness, as well as DOP quality. It is also possible to check for C/N0 (carrier-to-noise density). UTC_DATE_TIME correctness is checked when the raw data is parsed within the `gpsFormat.py` module and could easily be updated to double check yyyy/mm/dd/hh with current time.
+This method tests for the GNSS_RUN_STATUS, FIX_STATUS, UTC_DATE_TIME for correctness, as well as DOP quality. It is also possible to check for C/N0 (carrier-to-noise density). UTC_DATE_TIME correctness is checked when the raw data is parsed within the `gpsFormat.py` module and could easily be updated to double check yyyy/mm/dd/hh with current time set in the RTC via NTP each day.
 
 ```
 # Get positioning data
@@ -89,5 +89,5 @@ mm = gpsD['MONTH']
 ```
 
 ## Known Problems
-- Flashing of the LEDs is not correct - toggling happens with intermittent on/off lengths - think this is caused by blocking functions (like `time.sleep`)
+- Flashing of the LEDs is not correct - toggling happens with intermittent on/off lengths - think this is caused by blocking functions (like `time.sleep`). Sleep can be replaced by a custom pause function that compares *time start* with *time start + delay*. **[edit: that is not the way to go. It is better though. More thought required.]**
 - Only *call_robot* state is sent - no GPS data - code is commented out
