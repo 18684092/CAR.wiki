@@ -91,3 +91,66 @@ mm = gpsD['MONTH']
 ## Known Problems
 - Flashing of the LEDs is not correct - toggling happens with intermittent on/off lengths - think this is caused by blocking functions (like `time.sleep`). Sleep can be replaced by a custom pause function that compares *time start* with *time start + delay*. **[edit: that is not the way to go. It is better though. More thought required.]**
 - Only *call_robot* state is sent - no GPS data - code is commented out
+
+## Example Run
+
+As can be seen, with a poor signal, initialising the modem to registered with a mobile operator can take several tries. Sometimes up to 20.
+```
+IN MAIN
+INIT HARDWARE
+INIT STATE MACHINE
+INIT MODEM
+Waiting for AT command response...
+RETRY 0
+COPS= 
+.RETRY 1
+COPS= 
+.RETRY 2
+COPS= 
+.RETRY 3
+COPS= 
+.RETRY 4
+```
+
+Once registered a list of available operators can be retrieved
+```
+COPS= ..+COPS: (2,"O2 - UK","O2 - UK","23410",0),(3,"vodafone UK","voda UK","23415",0),(3,"EE","EE","23430",0),,(0,1,2,3,4),(0,1,2)....OK..
+```
+The `(2,"O2 - UK","O2 - UK","23410",0)` first *2* before O2 means we can connect to this operator. The *3* in front of *Vodafone* means we can not.
+
+The internet connection is *idle*, because it hasn't connected (in this example connection wasn't asked for as the signal strength is too low). That is why there is no *IP Address*. CSQ is the signal strength, *31* means *-53dBm* or greater, which isn't useful, however the *99* means *Not Known or Not Detectable* - The signal is too poor. *COPS?* shows we are registered to O2, using a SIMCOM Ltd modem. 
+
+```
+Got AT: (89, 'Idle')
+IP: 0.0.0.0
+CSQ ..+CSQ: 31,99....OK..
+CGNAPN ..+CGNAPN: 0,""....OK..
+COPS? ..+COPS: 0,0,"O2 - UK",0....OK..
+CGMI ..SIMCOM_Ltd....OK..
+BAT ..+CBC: 0,65,3848....OK..
+SIM7000G INIT DONE
+STATUS: (89, 'Idle')
+```
+Next is the attempt to obtain a GPS fix, and check the battery voltage (*64%* and *3840mV*)
+```
+INIT GPS
+Attempting to establish GPS signal.
+..+CBC: 0,64,3840....OK..
+(2022, 2, 15, 17, 17, 46, 3, 46) 3840
+```
+
+The first GPS attempt uses the GNSS (Global navigation satellite system) but is unable to get a fix.
+```  
+0 GNSS: 1 Fix: 0 Latitude:  Long:  PDOP: n/a HDOP: n/a VDOP: n/a meanDOP n/a
+```
+
+35 Attempts later a fix was obtained.
+```
+35 GNSS: 1 Fix: 0 Latitude:  Long:  PDOP: n/a HDOP: n/a VDOP: n/a meanDOP n/a
+36 GNSS: 1 Fix: 1 Latitude: 53.229571 Long: -0.555412 PDOP: n/a HDOP: excellent VDOP: n/a meanDOP n/a
+37 GNSS: 1 Fix: 1 Latitude: 53.229582 Long: -0.555397 PDOP: good HDOP: excellent VDOP: excellent meanDOP excellent
+38 GNSS: 1 Fix: 1 Latitude: 53.229583 Long: -0.555403 PDOP: good HDOP: excellent VDOP: excellent meanDOP excellent
+39 GNSS: 1 Fix: 1 Latitude: 53.229600 Long: -0.555386 PDOP: good HDOP: excellent VDOP: excellent meanDOP excellent
+40 GNSS: 1 Fix: 1 Latitude: 53.229643 Long: -0.555352 PDOP: good HDOP: excellent VDOP: excellent meanDOP excellent
+41 GNSS: 1 Fix: 1 Latitude: 53.229638 Long: -0.555364 PDOP: good HDOP: excellent VDOP: excellent meanDOP excellent
+```
