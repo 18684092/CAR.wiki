@@ -32,3 +32,5 @@
 - [HDOP, VDOP and PDOP](https://gisgeography.com/gps-accuracy-hdop-pdop-gdop-multipath/)
 - [How GPS Receivers Work](https://gisgeography.com/trilateration-triangulation-gps/)
 - [GPS Selective Availability](https://gisgeography.com/selective-availability-gps/)
+- [Error Analysis](https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System)
+- [Dilution Of Precision](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
