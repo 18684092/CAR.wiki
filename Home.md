@@ -23,7 +23,7 @@
 <img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR1.drawio.png" alt="Flow Diagram">
 
 ### High-level program flow (Main Loop)
-<img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR2.drawio2.png" alt="Flow Diagram">
+<img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR2.drawio.png" alt="Flow Diagram">
 
 ### High-level program flow (Timer Loop)
 <img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR3.drawio.png" alt="Flow Diagram">
