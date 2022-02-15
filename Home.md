@@ -39,6 +39,9 @@ Only a few test scripts are currently within repo - actual CAR code is held back
 - [GPS Selective Availability](https://gisgeography.com/selective-availability-gps/)
 - [Error Analysis](https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System)
 - [Dilution Of Precision](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
+- SIM7000G has a [CEP](https://en.wikipedia.org/wiki/Circular_error_probable) of 2.5m
+- A DOP of 3 would mean 50% of positions would be 2.5 * 3 within 7.5m accuracy
+- Aiming for fixes within 5m would require a DOP of <2 (*ideal* or *excellent*)  
 
 | DOP Value | Rating | Description |
 | :-------: | :----- | :---------- |
