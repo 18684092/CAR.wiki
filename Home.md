@@ -7,7 +7,7 @@
  - Solar Charge Development Board
 
 ### Top Side
-<img src="https://github.com/18684092/CAR/blob/main/WikiFiles/SIM7000G-ESP32-TOP.jpg" width="640" alt="Circuit Board Top" ALIGN="left">
+<img src="https://github.com/18684092/CAR/blob/main/WikiFiles/SIM7000G-ESP32-TOP.jpg" width="640" alt="Circuit Board Top">
 <br>
 
 ### Bottom Side
