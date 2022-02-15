@@ -70,7 +70,7 @@ meandop = gpsD['MEAN_DOP_RATING']
 fixed = gnss == "1" and fix == "1"
 quality = meandop in ACCEPTED_DOPS
 error = gpsD['ERROR']
-if fixed and quality not error:
+if fixed and quality and not error:
     lat = gpsD['LATITUDE']
     lon = gpsD['LONGITUDE']
     yy = gpsD['YEAR']
