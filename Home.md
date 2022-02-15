@@ -1,4 +1,12 @@
-# Car
+# CAR Version 2
+
+# Hardware
+
+## LILYGO® TTGO T-SIM7000G Module ESP32-WROVER-B Chip WiFi Bluetooth
+ - 18560 Battery Holder 
+ - Solar Charge Development Board
+
+<img src="https://github.com/18684092/CAR/blob/main/WikiFiles/SIM7000G-ESP32.jpg" alt="Flow Diagram" ALIGN="left">
 
 ## MicroPython Flow
 
