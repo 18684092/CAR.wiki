@@ -1,6 +1,6 @@
 # CAR Version 2
 
-# Hardware
+## Hardware
 
 ## LILYGO® TTGO T-SIM7000G Module ESP32-WROVER-B Chip
  - WiFi 
