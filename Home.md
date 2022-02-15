@@ -42,7 +42,7 @@
 ### Getting a GPS Fix had intermittent problems 
 The initial code used *example* code to test for a GPS fix such as:
 ```
-## Get positioning data
+# Get positioning data
 raw = gsm.atcmd('AT+CGNSINF', printable=True)
 string = raw.split(',')
 if (int(string[1]) == 1):
@@ -61,6 +61,7 @@ if (int(string[1]) == 1):
 It has been replaced by returning a dictionary of parsed values `gpsD = gpsToDict(raw)`
 
 ```
+# Get positioning data
 raw = gsm.atcmd('AT+CGNSINF', printable=True)
 gpsD = gpsToDict(raw)
 fix = gpsD['FIX_STATUS']
