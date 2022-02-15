@@ -6,7 +6,7 @@
  - 18560 Battery Holder 
  - Solar Charge Development Board
 
-<img src="https://github.com/18684092/CAR/blob/main/WikiFiles/SIM7000G-ESP32.jpg" alt="Flow Diagram" ALIGN="left">
+<img src="https://github.com/18684092/CAR/blob/main/WikiFiles/SIM7000G-ESP32.jpg" width="640" alt="Circuit Board" ALIGN="left">
 
 ## MicroPython Flow
 
