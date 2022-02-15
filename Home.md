@@ -21,13 +21,13 @@
 ## Software - MicroPython Flow
 ### High-level program flow (Initialisation and Setup)
 <img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR1.drawio.png" alt="Flow Diagram 1">
-
+<hr>
 ### High-level program flow (Main Loop)
 <img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR2.drawio.png" alt="Flow Diagram 2">
-
+<hr>
 ### High-level program flow (Timer Loop)
 <img src="https://github.com/18684092/CAR/blob/main/WikiFiles/CAR3.drawio.png" alt="Flow Diagram 3">
-
+<hr>
 ## GPS Related
 - [HDOP, VDOP and PDOP](https://gisgeography.com/gps-accuracy-hdop-pdop-gdop-multipath/)
 - [How GPS Receivers Work](https://gisgeography.com/trilateration-triangulation-gps/)
@@ -36,3 +36,19 @@
 - [Dilution Of Precision](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
 
 ### Getting a GPS Fix (Warm Up)
+The initial code used *example* code to test for a GPS fix such as:
+```
+# Get positioning data
+raw = gsm.atcmd('AT+CGNSINF', printable=True)
+string = raw.split(',')
+if (int(string[1]) == 1):
+    # Then GPS connected and values recieved
+    yy=string[2][:4]
+    mm=string[2][4:6]
+    dd=string[2][6:8]
+    h=string[2][8:10]
+    m=string[2][10:12]
+    s=string[2][12:]
+    lat=string[3]
+    lon=string[4]   
+```
