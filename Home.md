@@ -144,7 +144,11 @@ The first GPS attempt uses the GNSS (Global navigation satellite system) but is 
 0 GNSS: 1 Fix: 0 Latitude:  Long:  PDOP: n/a HDOP: n/a VDOP: n/a meanDOP n/a
 ```
 
-35 Attempts later a fix was obtained.
+**Attempts are made once per second**
+
+36 Attempts later a fix was obtained, however this fix was very poor, although *HDOP* was excellent, *PDOP* and *VDOP* were not available (and hence no mean DOP value).
+
+Attempt 37 did manage a good positional fix (mean DOP is excellent).
 ```
 35 GNSS: 1 Fix: 0 Latitude:  Long:  PDOP: n/a HDOP: n/a VDOP: n/a meanDOP n/a
 36 GNSS: 1 Fix: 1 Latitude: 53.229571 Long: -0.555412 PDOP: n/a HDOP: excellent VDOP: n/a meanDOP n/a
@@ -154,3 +158,9 @@ The first GPS attempt uses the GNSS (Global navigation satellite system) but is 
 40 GNSS: 1 Fix: 1 Latitude: 53.229643 Long: -0.555352 PDOP: good HDOP: excellent VDOP: excellent meanDOP excellent
 41 GNSS: 1 Fix: 1 Latitude: 53.229638 Long: -0.555364 PDOP: good HDOP: excellent VDOP: excellent meanDOP excellent
 ```
+
+Later on, the quality of the position was not quite as good.
+```
+57 GNSS: 1 Fix: 1 Latitude: 53.229492 Long: -0.555464 PDOP: good HDOP: good VDOP: ideal meanDOP good
+```
+
