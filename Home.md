@@ -1,4 +1,5 @@
 # CAR Version 2
+Only a few test scripts are currently within repo - actual CAR code is held back and **not** made public.
 
 ## Hardware
 
