@@ -202,4 +202,4 @@ The first reading, 0, has a PDOP of good (5) so  CEP of 2.5m * 5 makes this read
 <hr>
 
 <a name="my1"><sup>[1](#my1)</sup></a>
-<sup>[1](#myfootnote1)</sup>
+<sup>[1](#myfootnote1)</sup> Mean DOP is probably meaningless and only PDOP used. Mean will be removed at some stage.
