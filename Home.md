@@ -89,9 +89,9 @@ while not fixed:
 
     fix = gpsD['FIX_STATUS']
     gnss = gpsD['GNSS_RUN_STATUS']
-    meanDOP = gpsD['MEAN_DOP_RATING']
+    pDOP = gpsD['PDOP_RATING']
 
-    quality = meanDOP in ACCEPTED_DOPS
+    quality = pDOP in ACCEPTED_DOPS
     satFix = gnss == "1" and fix == "1"
     error = gpsD['ERROR']
     fixed = quality and satFix and not error
