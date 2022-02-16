@@ -163,7 +163,7 @@ The first GPS attempt uses the GNSS (Global navigation satellite system) but is 
 
 36 Attempts later a fix was obtained, however this fix was very poor, although *HDOP* was excellent, *PDOP* and *VDOP* were not available (and hence no mean DOP value)[^1].
 
-Attempt 37 did manage a good positional fix (mean DOP is excellent)[^1].
+Attempt 37 did manage a good positional fix (mean DOP is excellent).
 ```
 35 GNSS: 1 Fix: 0 Latitude:  Long:  PDOP: n/a HDOP: n/a VDOP: n/a meanDOP n/a
 36 GNSS: 1 Fix: 1 Latitude: 55.229571 Long: -0.555412 PDOP: n/a HDOP: excellent VDOP: n/a meanDOP n/a
