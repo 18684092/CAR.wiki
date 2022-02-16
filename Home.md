@@ -192,7 +192,7 @@ The numbers on the left are seconds. Starts at 0 secs and runs for 10 minutes. S
 623 GNSS: 1 Fix: 1 Latitude: 55.229206 Long: -0.555767 PDOP: excellent HDOP: excellent VDOP: ideal meanDOP excellent
 ```
 
-**The best reading should be 560 as HDOP and VDOP are classed as ideal**
+**The best reading should be 560 as HDOP and VDOP are classed as ideal** although this reading is still 5m out if plotting the co-ords onto Google Maps satellite view, but the road map view and satellite view also disagree by 3 to 5 metres in this area. PDOP of *excellent* (a multiplier of 2) suggests the 2.5m CEP probability of the device is likely to me the fix is accurate to within 5m (CEP * DOP = 2.5 * 2 = 5m) 
 
 
 
