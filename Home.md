@@ -165,7 +165,6 @@ The first GPS attempt uses the GNSS (Global navigation satellite system) but is 
 
 Attempt 37 did manage a good positional fix (mean DOP is excellent).
 
-[^1]: Mean DOP is probably meaningless and will be removed. PDOP is what is required.
 
 ```
 35 GNSS: 1 Fix: 0 Latitude:  Long:  PDOP: n/a HDOP: n/a VDOP: n/a meanDOP n/a
