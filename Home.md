@@ -178,6 +178,8 @@ Later on, the quality of the position was not quite as good.
 ```
 57 GNSS: 1 Fix: 1 Latitude: 55.229492 Long: -0.555464 PDOP: good HDOP: good VDOP: ideal meanDOP good
 ```
+
+[^1]: Mean DOP is probably meaningless and will be removed. PDOP is what is required.
 <hr>
 
 ## A Stationary Receiver Over Time
@@ -198,4 +200,4 @@ The first reading, 0, has a PDOP of good (5) so  CEP of 2.5m * 5 makes this read
 
 <hr>
 
-[^1]: Mean DOP is probably meaningless and will be removed. PDOP is what is required.
+
