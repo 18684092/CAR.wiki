@@ -161,9 +161,9 @@ The first GPS attempt uses the GNSS (Global navigation satellite system) but is 
 
 **Attempts are made once per second**
 
-36 Attempts later a fix was obtained, however this fix was very poor, although *HDOP* was excellent, *PDOP* and *VDOP* were not available (and hence no mean DOP[^1] value).
+36 Attempts later a fix was obtained, however this fix was very poor, although *HDOP* was excellent, *PDOP* and *VDOP* were not available (and hence no mean DOP value)[^1].
 
-Attempt 37 did manage a good positional fix (mean DOP[^1] is excellent).
+Attempt 37 did manage a good positional fix (mean DOP is excellent)[^1].
 ```
 35 GNSS: 1 Fix: 0 Latitude:  Long:  PDOP: n/a HDOP: n/a VDOP: n/a meanDOP n/a
 36 GNSS: 1 Fix: 1 Latitude: 55.229571 Long: -0.555412 PDOP: n/a HDOP: excellent VDOP: n/a meanDOP n/a
@@ -197,4 +197,5 @@ The numbers on the left are seconds. Starts at 0 secs and runs for 10 minutes. S
 The first reading, 0, has a PDOP of good (5) so  CEP of 2.5m * 5 makes this reading have a 50% probability of being accurate within 12.5m 
 
 <hr>
+
 [^1]: Mean DOP is probably meaningless and will be removed. PDOP is what is required.
