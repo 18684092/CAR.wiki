@@ -111,6 +111,7 @@ mm = gpsD['MONTH']
 <hr>
 
 ## Example Run
+**The latitude degrees has been changed for privacy**
 
 As can be seen, with a poor signal, initialising the modem to registered with a mobile operator can take several tries. Here it was *4* but Sometimes up to 20.
 ```
