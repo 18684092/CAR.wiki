@@ -161,7 +161,7 @@ The first GPS attempt uses the GNSS (Global navigation satellite system) but is 
 
 **Attempts are made once per second**
 
-36 Attempts later a fix was obtained, however this fix was very poor, although *HDOP* was excellent, *PDOP* and *VDOP* were not available (and hence no mean DOP value).
+36 Attempts later a fix was obtained, however this fix was very poor, although *HDOP* was excellent, *PDOP* and *VDOP* were not available (and hence no mean DOP value)<a name="myfootnote1">[1]</a>: Footnote content goes here.
 
 Attempt 37 did manage a good positional fix (mean DOP is excellent).
 
@@ -202,3 +202,4 @@ The first reading, 0, has a PDOP of good (5) so  CEP of 2.5m * 5 makes this read
 <hr>
 
 
+<sup>[1](#myfootnote1)</sup>
