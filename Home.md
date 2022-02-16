@@ -197,4 +197,4 @@ The numbers on the left are seconds. Starts at 0 secs and runs for 10 minutes. S
 The first reading, 0, has a PDOP of good (5) so  CEP of 2.5m * 5 makes this reading have a 50% probability of being accurate within 12.5m 
 
 <hr>
-[^1] Mean DOP is probably meaningless and will be removed. PDOP is what is required.
+[^1]: Mean DOP is probably meaningless and will be removed. PDOP is what is required.
