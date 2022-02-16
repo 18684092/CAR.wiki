@@ -1,0 +1,1 @@
+[^1]: Mean DOP is probably meaningless and will be removed. PDOP is what is required.
