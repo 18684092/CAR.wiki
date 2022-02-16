@@ -180,20 +180,15 @@ Later on, the quality of the position was not quite as good.
 
 ## A Stationary Receiver Over Time
 The numbers on the left are seconds. Starts at 0 secs and runs for 10 minutes. Signal varies and the position varies. The device was left on a window sill with someone walking around the room on a cloudy day. The longitude has changed by almost 30m and latitude by 15m
-
-`  0 GNSS: 1 Fix: 1 Latitude: 55.229354 Long: -0.555471 PDOP: good HDOP: good VDOP: ideal meanDOP good`
-
-`169 GNSS: 1 Fix: 1 Latitude: 55.229348 Long: -0.555474 PDOP: good HDOP: good VDOP: ideal meanDOP excellent`
-
-`260 GNSS: 1 Fix: 1 Latitude: 55.229345 Long: -0.555474 PDOP: good HDOP: good VDOP: ideal meanDOP excellent`
-
-`355 GNSS: 1 Fix: 1 Latitude: 55.229297 Long: -0.555525 PDOP: good HDOP: excellent VDOP: ideal meanDOP excellent`
-
-`480 GNSS: 1 Fix: 1 Latitude: 55.229298 Long: -0.555526 PDOP: excellent HDOP: excellent VDOP: ideal meanDOP excellent`
-
-`560 GNSS: 1 Fix: 1 Latitude: 55.229297 Long: -0.555529 PDOP: excellent HDOP: ideal VDOP: ideal meanDOP ideal`
-
-`623 GNSS: 1 Fix: 1 Latitude: 55.229206 Long: -0.555767 PDOP: excellent HDOP: excellent VDOP: ideal meanDOP excellent`
+```
+  0 GNSS: 1 Fix: 1 Latitude: 55.229354 Long: -0.555471 PDOP: good HDOP: good VDOP: ideal meanDOP good
+169 GNSS: 1 Fix: 1 Latitude: 55.229348 Long: -0.555474 PDOP: good HDOP: good VDOP: ideal meanDOP excellent
+260 GNSS: 1 Fix: 1 Latitude: 55.229345 Long: -0.555474 PDOP: good HDOP: good VDOP: ideal meanDOP excellent
+355 GNSS: 1 Fix: 1 Latitude: 55.229297 Long: -0.555525 PDOP: good HDOP: excellent VDOP: ideal meanDOP excellent
+480 GNSS: 1 Fix: 1 Latitude: 55.229298 Long: -0.555526 PDOP: excellent HDOP: excellent VDOP: ideal meanDOP excellent
+560 GNSS: 1 Fix: 1 Latitude: 55.229297 Long: -0.555529 PDOP: excellent HDOP: ideal VDOP: ideal meanDOP ideal
+623 GNSS: 1 Fix: 1 Latitude: 55.229206 Long: -0.555767 PDOP: excellent HDOP: excellent VDOP: ideal meanDOP excellent
+```
 
 
 
