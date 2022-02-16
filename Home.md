@@ -3,7 +3,7 @@ Only a few test scripts are currently within repo - actual CAR code is held back
 
 ## Hardware
 
-## LILYGO® TTGO T-SIM7000G Module ESP32-WROVER-B Chip
+## LILYGO® T-SIM7000G Module ESP32-WROVER-B Chip
  - WiFi 
  - Bluetooth
  - LTE
