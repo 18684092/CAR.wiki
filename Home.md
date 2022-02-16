@@ -161,7 +161,7 @@ The first GPS attempt uses the GNSS (Global navigation satellite system) but is 
 
 **Attempts are made once per second**
 
-36 Attempts later a fix was obtained, however this fix was very poor, although *HDOP* was excellent, *PDOP* and *VDOP* were not available (and hence no mean DOP value)<sup>[1](#myfootnote1)</sup>.
+36 Attempts later a fix was obtained, however this fix was very poor, although *HDOP* was excellent, *PDOP* and *VDOP* were not available (and hence no mean DOP value)<sup>[1](#myfootnotes)</sup>.
 
 Attempt 37 did manage a good positional fix (mean DOP is excellent).
 
