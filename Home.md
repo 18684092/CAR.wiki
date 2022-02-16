@@ -194,6 +194,6 @@ The numbers on the left are seconds. Starts at 0 secs and runs for 10 minutes. S
 
 **The best reading should be 560 as HDOP and VDOP are classed as ideal** although this reading is still 5m out if plotting the co-ords onto Google Maps satellite view, but the road map view and satellite view also disagree by 3 to 5 metres in this area. PDOP of *excellent* (a multiplier of 2) suggests the 2.5m CEP probability of the device is likely to mean the fix is accurate to within 5m (CEP * DOP = 2.5 * 2 = 5m).  
 
-
+The first reading, 0, has a PDOP of good (5) so  CEP of 2.5m * 5 makes this reading have a 50% probability of being accurate within 12.5m 
 
 
