@@ -178,6 +178,7 @@ Later on, the quality of the position was not quite as good.
 ```
 57 GNSS: 1 Fix: 1 Latitude: 55.229492 Long: -0.555464 PDOP: good HDOP: good VDOP: ideal meanDOP good
 ```
+<hr>
 
 ## A Stationary Receiver Over Time
 The numbers on the left are seconds. Starts at 0 secs and runs for 10 minutes. Signal varies and the position varies. The device was left on a window sill with someone walking around the room on a cloudy day. The longitude has changed by almost 30m and latitude by 15m
@@ -191,6 +192,7 @@ The numbers on the left are seconds. Starts at 0 secs and runs for 10 minutes. S
 623 GNSS: 1 Fix: 1 Latitude: 55.229206 Long: -0.555767 PDOP: excellent HDOP: excellent VDOP: ideal meanDOP excellent
 ```
 
+**The best reading should be 560 as HDOP and VDOP are classed as ideal**
 
 
 
